@@ -1,0 +1,1985 @@
+{
+ "categories": [
+  {
+   "slug": "tiffins",
+   "name": "Tiffins & Breakfast",
+   "tagline": "Steamed, ghee-kissed and served with sambar & three chutneys",
+   "glyph": "idli",
+   "cover": "img/menu/idli.jpg"
+  },
+  {
+   "slug": "dosas",
+   "name": "Dosas",
+   "tagline": "Crisp, golden and roasted to order on the tawa",
+   "glyph": "dosa",
+   "cover": "img/menu/dosa-ghee.jpg"
+  },
+  {
+   "slug": "uthappam",
+   "name": "Uthappam & Pesarattu",
+   "tagline": "Thick griddle pancakes and Andhra-style green-gram classics",
+   "glyph": "griddle",
+   "cover": "img/menu/uttapam.jpg"
+  },
+  {
+   "slug": "starters",
+   "name": "Starters & Tandoor",
+   "tagline": "Paneer, mushroom and veggie plates with a Deccan accent",
+   "glyph": "skewer",
+   "cover": null
+  },
+  {
+   "slug": "soups",
+   "name": "Soups",
+   "tagline": "Warm bowls to begin with",
+   "glyph": "soup",
+   "cover": null
+  },
+  {
+   "slug": "sides",
+   "name": "Sides & Accompaniments",
+   "tagline": "Raitas, salads, curd and papads",
+   "glyph": "side",
+   "cover": null
+  },
+  {
+   "slug": "rice",
+   "name": "Rice Bowls & Meals",
+   "tagline": "Comfort rice bowls and homely favourites",
+   "glyph": "rice",
+   "cover": "img/menu/thali.jpg"
+  },
+  {
+   "slug": "biryani",
+   "name": "Biryani & Pulao",
+   "tagline": "Handi favourites and fragrant pulaos from the Deccan",
+   "glyph": "biryani",
+   "cover": null
+  },
+  {
+   "slug": "chinese",
+   "name": "Indo-Chinese",
+   "tagline": "Wok-tossed noodles and fried rice",
+   "glyph": "noodle",
+   "cover": null
+  },
+  {
+   "slug": "punjabi",
+   "name": "Punjabi Favourites",
+   "tagline": "Chole bhature and kulcha combos",
+   "glyph": "kulcha",
+   "cover": "img/menu/poori.jpg"
+  },
+  {
+   "slug": "breads",
+   "name": "Breads & Parathas",
+   "tagline": "From the tandoor, brushed with butter",
+   "glyph": "bread",
+   "cover": null
+  },
+  {
+   "slug": "snacks",
+   "name": "Evening Snacks & Bakery",
+   "tagline": "Hyderabadi bakery treats and teatime snacks",
+   "glyph": "snack",
+   "cover": null
+  },
+  {
+   "slug": "desserts",
+   "name": "Desserts",
+   "tagline": "Sweet endings — a couple of them served sizzling",
+   "glyph": "dessert",
+   "cover": null
+  },
+  {
+   "slug": "beverages",
+   "name": "Chai, Coffee & Juices",
+   "tagline": "Filter coffee, jaggery chai and fresh fruit juices",
+   "glyph": "cup",
+   "cover": null
+  },
+  {
+   "slug": "flasks",
+   "name": "Flasks for the Table",
+   "tagline": "Family-size flasks made for sharing",
+   "glyph": "flask",
+   "cover": null
+  },
+  {
+   "slug": "extras",
+   "name": "Extras & Add-ons",
+   "tagline": "Little extras for your plate and pantry",
+   "glyph": "spoon",
+   "cover": null
+  }
+ ],
+ "items": [
+  {
+   "slug": "ghee-idli",
+   "name": "Ghee Idli",
+   "desc": "(3 Pieces), Round, Soft, Fluffy, Steamed Cakes & Topped With Ghee, Steamed Cakes Are Made From A Fermented Batter Of Idli Rava And Urad Dal (Black Gram), Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 125,
+   "cat": "tiffins",
+   "img": "idli.jpg",
+   "best": 1,
+   "tags": [],
+   "available": 1,
+   "sort": 0
+  },
+  {
+   "slug": "ghee-podi-idli",
+   "name": "Ghee Podi Idli",
+   "desc": "(3 Pieces), Round, Soft, Fluffy, Steamed Cakes & Topped With Ghee & In-House Lentil Podi, Steamed Cakes Are Made From A Fermented Batter Of Idli Rava And Urad Dal (Black Gram), Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 140,
+   "cat": "tiffins",
+   "img": "idli.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 1
+  },
+  {
+   "slug": "ghee-pongal",
+   "name": "Ghee Pongal",
+   "desc": "A Traditional South Indian Dish Made With Rice And Moong Dal, Simmered Together To A Soft, Creamy Texture And Seasoned With Ghee, Black Pepper, Ginger, And Cashews, Served With Sambar & Palli Chutney.",
+   "price": 140,
+   "cat": "tiffins",
+   "img": "pongal.jpg",
+   "best": 1,
+   "tags": [],
+   "available": 1,
+   "sort": 2
+  },
+  {
+   "slug": "ghee-upma",
+   "name": "Ghee Upma",
+   "desc": "Comforting South Indian Dish Made From Roasted Semolina (Rava) Cooked With Ghee, Mild Spices, Ginger, And Curry Leaves, Served With Sambar & Palli Chutney.",
+   "price": 130,
+   "cat": "tiffins",
+   "img": "pongal.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 3
+  },
+  {
+   "slug": "kanchipuram-idli",
+   "name": "Kanchipuram Idli",
+   "desc": "(3 Pieces), A Traditional Variation Of Idli From The Temple Town Of Kanchipuram, Seasoned With Ghee, Curry Leaves, Cumin, Ginger And Black Pepper And Cashew, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 125,
+   "cat": "tiffins",
+   "img": "idli.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 4
+  },
+  {
+   "slug": "perugu-vada-dahi-vada",
+   "name": "Perugu Vada (Dahi Vada)",
+   "desc": "Perugu vada, Popular Indian Delicacy Made With Soft, Deep-Fried Lentil Doughnuts Soaked In Fresh, Creamy Yogurt, Topped With Boondi.",
+   "price": 160,
+   "cat": "tiffins",
+   "img": "vada.jpg",
+   "best": 1,
+   "tags": [],
+   "available": 1,
+   "sort": 5
+  },
+  {
+   "slug": "plain-idli",
+   "name": "Plain Idli",
+   "desc": "3 Pieces, Round, Soft, Fluffy, Steamed Cakes Made From A Fermented Batter Of Idli Rava And Urad Dal (Black Gram), Served With Sambhar & An Assortment Of Three Chutneys",
+   "price": 95,
+   "cat": "tiffins",
+   "img": "idli.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 6
+  },
+  {
+   "slug": "poori",
+   "name": "Poori",
+   "desc": "Poori Is A Classic Indian Bread Made From Unleavened Whole Wheat Dough, Rolled Into Small Discs And Deep-Fried Until Golden And Puffed, Served With Kurma & Bombay Curry.",
+   "price": 170,
+   "cat": "tiffins",
+   "img": "poori.jpg",
+   "best": 1,
+   "tags": [],
+   "available": 1,
+   "sort": 7
+  },
+  {
+   "slug": "rasam-chitti-idli",
+   "name": "Rasam Chitti Idli",
+   "desc": "(12 pieces) mini idli — a Comforting South Indian Dish Where Soft, Fluffy Button (Mini) Idlis Are Soaked In A Hot, Tangy And Spiced Rasam Made With Tamarind, Tomatoes, Pepper And A Blend Of Aromatic Spices.",
+   "price": 120,
+   "cat": "tiffins",
+   "img": "idli.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 8
+  },
+  {
+   "slug": "rasam-vada",
+   "name": "Rasam Vada",
+   "desc": "A Comforting South Indian Dish Where (3 Pcs) Of Vada Are Soaked In A Hot, Tangy, And Spiced Rasam Made With Tamarind, Tomatoes, Pepper And A Blend Of Aromatic Spices.",
+   "price": 140,
+   "cat": "tiffins",
+   "img": "vada.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 9
+  },
+  {
+   "slug": "sambar-chitti-idli",
+   "name": "Sambar Chitti Idli",
+   "desc": "(12 pieces mini idli) — a comforting South Indian dish where soft, fluffy button (mini) idlis are soaked in a hot, aromatic sambar.",
+   "price": 120,
+   "cat": "tiffins",
+   "img": "idli.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 10
+  },
+  {
+   "slug": "sambar-vada",
+   "name": "Sambar Vada",
+   "desc": "A comforting South Indian dish where (3 pcs) of vada are soaked in a hot, aromatic sambar.",
+   "price": 140,
+   "cat": "tiffins",
+   "img": "vada.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 11
+  },
+  {
+   "slug": "vada",
+   "name": "Vada",
+   "desc": "(3 Pieces) vada, A Popular South Indian Savory Breakfast Made From Ground Urad Dal Batter, Seasoned With Spices, Curry Leaves, And Green Chillies. Shaped Like A Doughnut And Deep-Fried Until Golden And Crispy On The Outside While Soft Inside, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 120,
+   "cat": "tiffins",
+   "img": "vada.jpg",
+   "best": 1,
+   "tags": [],
+   "available": 1,
+   "sort": 12
+  },
+  {
+   "slug": "butter-dosa",
+   "name": "Butter Dosa",
+   "desc": "Butter Dosa Is A Golden, And Crispy Dosa Generously Smeared With Amul Butter, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 160,
+   "cat": "dosas",
+   "img": "dosa-ghee.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 13
+  },
+  {
+   "slug": "butter-garlic-dosa",
+   "name": "Butter Garlic Dosa",
+   "desc": "Butter Garlic Roast Dosa Is A Crispy Golden Dosa Roasted With A Generous Spread Of Butter And Smeared With Fresh Garlic Paste, Topped With Roasted Garlic Chunks, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 180,
+   "cat": "dosas",
+   "img": "dosa-ghee.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 14
+  },
+  {
+   "slug": "butter-masala-dosa",
+   "name": "Butter Masala Dosa",
+   "desc": "Butter Masala Dosa Is A Golden, And Crispy Dosa Generously Smeared With Amul Butter, Filled With Potato-Onion Masala Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 180,
+   "cat": "dosas",
+   "img": "dosa-masala.jpg",
+   "best": 1,
+   "tags": [],
+   "available": 1,
+   "sort": 15
+  },
+  {
+   "slug": "chettinadu-ghee-masala-dosa",
+   "name": "Chettinadu Ghee Masala Dosa",
+   "desc": "A Golden Dosa Smeared With A Spicy Chettinad-Style Masala, Prepared Using Freshly Ground Spices, Onions, Curry Leaves, And Chilies, Filled With A Spiced Potato-Onion Masala. Served With Sambar & Assortment Of Three Chutneys.",
+   "price": 190,
+   "cat": "dosas",
+   "img": "dosa-masala.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 16
+  },
+  {
+   "slug": "ghee-karam-dosa",
+   "name": "Ghee Karam Dosa",
+   "desc": "A Golden Dosa Smeared With A Spicy Rayalaseema Style Erra Kaaram Paste, Prepared Using Freshly Ground Onion, Garlic & Dry Red Chilli. Served With Sambar & Assortment Of Three Chutneys.",
+   "price": 170,
+   "cat": "dosas",
+   "img": "dosa-podi.jpg",
+   "best": 1,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 17
+  },
+  {
+   "slug": "ghee-karam-masala-dosa",
+   "name": "Ghee Karam Masala Dosa",
+   "desc": "A Golden Dosa Smeared With A Spicy Rayalaseema Style Erra Kaaram Paste, Prepared Using Freshly Ground Onion, Garlic & Dry Red Chilli, Filled With A Spiced Potato-Onion Masala. Served With Sambar & Assortment Of Three Chutneys.",
+   "price": 190,
+   "cat": "dosas",
+   "img": "dosa-podi.jpg",
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 18
+  },
+  {
+   "slug": "ghee-masala-dosa",
+   "name": "Ghee Masala Dosa",
+   "desc": "A Crisp And Golden South Indian Crepe Made From Fermented Rice And Urad Dal Batter, Roasted With Aromatic Ghee, Filled With A Spiced Potato-Onion Masala, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 180,
+   "cat": "dosas",
+   "img": "dosa-masala.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 19
+  },
+  {
+   "slug": "ghee-podi-dosa",
+   "name": "Ghee Podi Dosa",
+   "desc": "Ghee Podi Dosa Is A Crisp, Golden Dosa Generously Smeared With Ghee And Sprinkled With In-House Lentil Podi. The Combination Of Richness From Ghee And Fiery Podi Makes It A Flavorful Twist On The Classic Dosa, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 170,
+   "cat": "dosas",
+   "img": "dosa-podi.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 20
+  },
+  {
+   "slug": "ghee-podi-masala-dosa",
+   "name": "Ghee Podi Masala Dosa",
+   "desc": "Ghee Podi Masala Dosa Is A Crisp, Golden Dosa Generously Smeared With Ghee And Sprinkled With In-House Lentil Podi, Filled With A Spiced Potato-Onion Masala. The Combination Of Richness From Ghee And Fiery Podi Makes It A Flavorful Twist On The Classic Dosa, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 190,
+   "cat": "dosas",
+   "img": "dosa-podi.jpg",
+   "best": 1,
+   "tags": [],
+   "available": 1,
+   "sort": 21
+  },
+  {
+   "slug": "ghee-roast-dosa",
+   "name": "Ghee Roast Dosa",
+   "desc": "Ghee Roast Dosa Is A Golden, And Extra-Crispy Dosa Generously Roasted With Aromatic Ghee, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 160,
+   "cat": "dosas",
+   "img": "dosa-ghee.jpg",
+   "best": 1,
+   "tags": [],
+   "available": 1,
+   "sort": 22
+  },
+  {
+   "slug": "gongura-onion-ghee-dosa",
+   "name": "Gongura Onion Ghee Dosa",
+   "desc": "A Golden Dosa Smeared With A Tangy Gongura Paste, Prepared Using Freshly Ground Gongura, Garlic & Dry Red Green Chilli , Sprinkled With Freshly Chopped Onions. Served With Sambar & Assortment Of Three Chutneys.",
+   "price": 190,
+   "cat": "dosas",
+   "img": "dosa-ghee.jpg",
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 23
+  },
+  {
+   "slug": "masala-dosa",
+   "name": "Masala Dosa",
+   "desc": "A Crisp And Golden South Indian Crepe Made From Fermented Rice And Urad Dal Batter, Filled With A Spiced Potato-Onion Masala, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 140,
+   "cat": "dosas",
+   "img": "dosa-masala.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 24
+  },
+  {
+   "slug": "mix-veg-uthappam",
+   "name": "Mix Veg Uthappam",
+   "desc": "A Soft, Thick South Indian Pancake Made From Fermented Rice And Urad Dal Batter, Generously Topped With A Colorful Mix Of Vegetables Like Onions, Tomatoes, Carrots And Green Chilies. Slightly Crisp On The Edges And Fluffy Inside, Served With Sambar & An assortment Of Three Chutneys.",
+   "price": 170,
+   "cat": "uthappam",
+   "img": "uttapam.jpg",
+   "best": 1,
+   "tags": [],
+   "available": 1,
+   "sort": 25
+  },
+  {
+   "slug": "mla-pesarattu-pesarattu-upma",
+   "name": "Mla Pesarattu (Pesarattu Upma)",
+   "desc": "A Nutritious Andhra Specialty Dosa Made From Green Gram (Moong Dal) Batter, Lightly Spiced With Ginger, Chilies, And Cumin, Layered With Soft, Flavourful Rava Upma, Topped With Finely Chopped Onions & Green Chilli, Served With Sambar & Assortment Of Three Chutneys.",
+   "price": 190,
+   "cat": "uthappam",
+   "img": "uttapam.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 26
+  },
+  {
+   "slug": "multi-millet-ghee-karam-dosa",
+   "name": "Multi Millet Ghee Karam Dosa",
+   "desc": "A Super Healthy Dosa Made Completely Of Fermented Millets (Ragi & Foxtail)- Urad Dal Batter. Smeared With Ghee & Spicy Rayalaseema Style Erra Kaaram Paste And Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 190,
+   "cat": "dosas",
+   "img": "dosa-podi.jpg",
+   "best": 0,
+   "tags": [
+    "millet",
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 27
+  },
+  {
+   "slug": "multi-millet-ghee-masala-dosa",
+   "name": "Multi Millet Ghee Masala Dosa",
+   "desc": "A Super Healthy Dosa Made Completely Of Fermented Millets (Ragi & Foxtail)- Urad Dal Batter. Smeared With Ghee, Filled With A Spiced Potato-Onion Masala And Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 200,
+   "cat": "dosas",
+   "img": "dosa-masala.jpg",
+   "best": 0,
+   "tags": [
+    "millet"
+   ],
+   "available": 1,
+   "sort": 28
+  },
+  {
+   "slug": "multi-millet-ghee-podi-dosa",
+   "name": "Multi Millet Ghee Podi Dosa",
+   "desc": "A Super Healthy Dosa Made Completely Of Fermented Millets (Ragi & Foxtail)- Urad Dal Batter. Smeared With Ghee, Sprinkled With In-House Lentil Podi And Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 190,
+   "cat": "dosas",
+   "img": "dosa-podi.jpg",
+   "best": 0,
+   "tags": [
+    "millet"
+   ],
+   "available": 1,
+   "sort": 29
+  },
+  {
+   "slug": "multi-millet-ghee-roast-dosa",
+   "name": "Multi Millet Ghee Roast Dosa",
+   "desc": "A Super Healthy Dosa Made Completely Of Fermented Millets (Ragi & Foxtail) - Urad Dal Batter. Roasted With Ghee And Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 180,
+   "cat": "dosas",
+   "img": "dosa-ghee.jpg",
+   "best": 0,
+   "tags": [
+    "millet"
+   ],
+   "available": 1,
+   "sort": 30
+  },
+  {
+   "slug": "onion-dosa",
+   "name": "Onion Dosa",
+   "desc": "South Indian Crepe Made From A Fermented Batter Of Rice And Urad Dal & Freshly Chopped Onions Are Sprinkled On Top, Soft Inside, Crispy & Golden Outside, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 140,
+   "cat": "dosas",
+   "img": "dosa-ghee.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 31
+  },
+  {
+   "slug": "onion-masala-rava-dosa",
+   "name": "Onion Masala Rava Dosa",
+   "desc": "A Crisp, Golden, And Lacy Dosa Made With Semolina And Rice Flour, Topped With Onions, Green Chilies, And Curry Leaves, And Filled With A Spiced Potato Masala. Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 190,
+   "cat": "dosas",
+   "img": "dosa-masala.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 32
+  },
+  {
+   "slug": "onion-pesarattu",
+   "name": "Onion Pesarattu",
+   "desc": "A Nutritious Andhra Specialty Dosa Made From Green Gram (Moong Dal) Batter, Lightly Spiced With Ginger, Chilies, And Cumin, Topped With Finely Chopped Onions & Green Chilli, Served With Sambar & Assortment Of Three Chutneys.",
+   "price": 165,
+   "cat": "uthappam",
+   "img": "uttapam.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 33
+  },
+  {
+   "slug": "onion-rava-dosa",
+   "name": "Onion Rava Dosa",
+   "desc": "A Crisp, Lacy Dosa Made From Semolina, Rice Flour, And Spices, Topped With Finely Chopped Onions, Green Chilies, And Curry Leaves. Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 170,
+   "cat": "dosas",
+   "img": "dosa-ghee.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 34
+  },
+  {
+   "slug": "onion-uthappam",
+   "name": "Onion Uthappam",
+   "desc": "A Soft, Thick South Indian Pancake Made From Fermented Rice And Urad Dal Batter, Slightly Crispy On The Edges And Fluffy In The Center, Topped With Fresh Chopped Onion. Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 160,
+   "cat": "uthappam",
+   "img": "uttapam.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 35
+  },
+  {
+   "slug": "plain-dosa",
+   "name": "Plain Dosa",
+   "desc": "South Indian Crepe Made From A Fermented Batter Of Rice And Urad Dal, Which Is Soft Inside, Crispy & Golden Outside, Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 115,
+   "cat": "dosas",
+   "img": "dosa-ghee.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 36
+  },
+  {
+   "slug": "plain-pesarattu",
+   "name": "Plain Pesarattu",
+   "desc": "A Nutritious Andhra Specialty Dosa Made From Green Gram (Moong Dal) Batter, Lightly Spiced With Ginger, Chilies, And Cumin, Served With Sambar & Assortment Of Three Chutneys.",
+   "price": 150,
+   "cat": "uthappam",
+   "img": "uttapam.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 37
+  },
+  {
+   "slug": "plain-rava-dosa",
+   "name": "Plain Rava Dosa",
+   "desc": "A Thin, Crisp, And Lacy Dosa Made With A Batter Of Semolina (Rava), Rice Flour, And Spices. Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 150,
+   "cat": "dosas",
+   "img": "dosa-ghee.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 38
+  },
+  {
+   "slug": "plain-uthappam",
+   "name": "Plain Uthappam",
+   "desc": "A Soft, Thick South Indian Pancake Made From Fermented Rice And Urad Dal Batter, Slightly Crispy On The Edges And Fluffy In The Center. Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 140,
+   "cat": "uthappam",
+   "img": "uttapam.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 39
+  },
+  {
+   "slug": "podi-uthappam",
+   "name": "Podi Uthappam",
+   "desc": "A Soft, Thick South Indian Pancake Made From Fermented Rice And Urad Dal Batter, Slightly Crispy On The Edges And Fluffy In The Center, Sprinkled With In-House Podi. Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 160,
+   "cat": "uthappam",
+   "img": "uttapam.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 40
+  },
+  {
+   "slug": "tomato-uthappam",
+   "name": "Tomato Uthappam",
+   "desc": "A Soft, Thick South Indian Pancake Made From Fermented Rice And Urad Dal Batter, Slightly Crispy On The Edges And Fluffy In The Center, Topped With Fresh Chopped Tomatoes. Served With Sambar & An Assortment Of Three Chutneys.",
+   "price": 160,
+   "cat": "uthappam",
+   "img": "uttapam.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 41
+  },
+  {
+   "slug": "venna-cotton-dosa",
+   "name": "Venna Cotton Dosa",
+   "desc": "Soft, fluffy, and thick dosa made from fermented rice.",
+   "price": 170,
+   "cat": "dosas",
+   "img": "dosa-masala.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 42
+  },
+  {
+   "slug": "venna-cotton-podi-masala-dosa",
+   "name": "Venna Cotton Podi Masala Dosa",
+   "desc": "A soft, fluffy, and thick dosa made from fermented rice.",
+   "price": 210,
+   "cat": "dosas",
+   "img": "dosa-podi.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 43
+  },
+  {
+   "slug": "vip-cotton-dosa",
+   "name": "Vip Cotton Dosa",
+   "desc": "A soft, fluffy, and thick dosa made from fermented rice.",
+   "price": 230,
+   "cat": "dosas",
+   "img": "dosa-masala.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 44
+  },
+  {
+   "slug": "allam-bellam-chai",
+   "name": "Allam Bellam Chai",
+   "desc": "(Ginger, Elaichi & Jaggery Tea)",
+   "price": 95,
+   "cat": "beverages",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 45
+  },
+  {
+   "slug": "bellam-jaggery-filter-coffee",
+   "name": "Bellam (Jaggery) Filter Coffee",
+   "desc": "",
+   "price": 95,
+   "cat": "beverages",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 46
+  },
+  {
+   "slug": "chai-tea",
+   "name": "Chai (Tea)",
+   "desc": "",
+   "price": 80,
+   "cat": "beverages",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 47
+  },
+  {
+   "slug": "filter-coffee",
+   "name": "Filter Coffee",
+   "desc": "",
+   "price": 80,
+   "cat": "beverages",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 48
+  },
+  {
+   "slug": "lemon-tea",
+   "name": "Lemon Tea",
+   "desc": "",
+   "price": 80,
+   "cat": "beverages",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 49
+  },
+  {
+   "slug": "mosambi-juice",
+   "name": "Mosambi Juice",
+   "desc": "Refreshing, citrusy drink made from fresh sweet lime (mosambi) juice. Light, tangy, and naturally sweet it.",
+   "price": 170,
+   "cat": "beverages",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 50
+  },
+  {
+   "slug": "orange-juice-seasonal",
+   "name": "Orange Juice (Seasonal)",
+   "desc": "A Refreshing Fresh Juice Made By Hand Pressing Seasonal Oranges Packed With Vitamin C.",
+   "price": 190,
+   "cat": "beverages",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "seasonal"
+   ],
+   "available": 1,
+   "sort": 51
+  },
+  {
+   "slug": "pineapple-juice",
+   "name": "Pineapple Juice",
+   "desc": "A tropical, refreshing beverage made from fresh, juicy pineapples. Sweet, tangy, and naturally vibrant it.",
+   "price": 170,
+   "cat": "beverages",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 52
+  },
+  {
+   "slug": "watermelon-juice",
+   "name": "Watermelon Juice",
+   "desc": "Refreshing, naturally sweet beverage made from fresh, juicy watermelons. Light, hydrating, and invigorating, it.",
+   "price": 170,
+   "cat": "beverages",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 53
+  },
+  {
+   "slug": "bun-maska",
+   "name": "Bun Maska",
+   "desc": "1 Piece",
+   "price": 80,
+   "cat": "snacks",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 54
+  },
+  {
+   "slug": "karam-murmuralu",
+   "name": "Karam Murmuralu",
+   "desc": "",
+   "price": 80,
+   "cat": "snacks",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 55
+  },
+  {
+   "slug": "mirchi-bajji",
+   "name": "Mirchi Bajji",
+   "desc": "4 Pieces",
+   "price": 120,
+   "cat": "snacks",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 56
+  },
+  {
+   "slug": "osmania-biscuit-2-pc",
+   "name": "Osmania Biscuit (2 Pc)",
+   "desc": "2 Pieces",
+   "price": 30,
+   "cat": "snacks",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 57
+  },
+  {
+   "slug": "palakova-bun",
+   "name": "Palakova Bun",
+   "desc": "1 Piece",
+   "price": 120,
+   "cat": "snacks",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 58
+  },
+  {
+   "slug": "punugulu",
+   "name": "Punugulu",
+   "desc": "16 Pieces",
+   "price": 120,
+   "cat": "snacks",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 59
+  },
+  {
+   "slug": "rusk-2-pc",
+   "name": "Rusk (2 Pc)",
+   "desc": "2 Pieces",
+   "price": 30,
+   "cat": "snacks",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 60
+  },
+  {
+   "slug": "stuffed-mirchi-bajji",
+   "name": "Stuffed Mirchi Bajji",
+   "desc": "4 Pieces",
+   "price": 135,
+   "cat": "snacks",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 61
+  },
+  {
+   "slug": "blackforest-pastry",
+   "name": "Blackforest Pastry",
+   "desc": "",
+   "price": 130,
+   "cat": "desserts",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 62
+  },
+  {
+   "slug": "chocolate-pastry",
+   "name": "Chocolate Pastry",
+   "desc": "",
+   "price": 130,
+   "cat": "desserts",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 63
+  },
+  {
+   "slug": "filter-coffee-tiramisu",
+   "name": "Filter Coffee Tiramisu",
+   "desc": "",
+   "price": 220,
+   "cat": "desserts",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 64
+  },
+  {
+   "slug": "gulab-jamun",
+   "name": "Gulab Jamun",
+   "desc": "",
+   "price": 160,
+   "cat": "desserts",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 65
+  },
+  {
+   "slug": "kaadhale-spl-pudding",
+   "name": "Kaadhale Spl Pudding",
+   "desc": "",
+   "price": 220,
+   "cat": "desserts",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "house-special"
+   ],
+   "available": 1,
+   "sort": 66
+  },
+  {
+   "slug": "mawa-cake",
+   "name": "Mawa Cake",
+   "desc": "",
+   "price": 90,
+   "cat": "desserts",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 67
+  },
+  {
+   "slug": "pineapple-pastry",
+   "name": "Pineapple Pastry",
+   "desc": "",
+   "price": 130,
+   "cat": "desserts",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 68
+  },
+  {
+   "slug": "sizzling-brownie-sundae",
+   "name": "Sizzling Brownie Sundae",
+   "desc": "",
+   "price": 220,
+   "cat": "desserts",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 69
+  },
+  {
+   "slug": "sizzling-carrot-halwa-sundae",
+   "name": "Sizzling Carrot Halwa Sundae",
+   "desc": "",
+   "price": 220,
+   "cat": "desserts",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 70
+  },
+  {
+   "slug": "munakaya-karivepaku-soup",
+   "name": "Munakaya Karivepaku Soup",
+   "desc": "",
+   "price": 190,
+   "cat": "soups",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 71
+  },
+  {
+   "slug": "sweet-corn-soup",
+   "name": "Sweet Corn Soup",
+   "desc": "",
+   "price": 190,
+   "cat": "soups",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 72
+  },
+  {
+   "slug": "tomato-kothimeera-soup",
+   "name": "Tomato Kothimeera Soup",
+   "desc": "",
+   "price": 190,
+   "cat": "soups",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 73
+  },
+  {
+   "slug": "veg-manchow-soup",
+   "name": "Veg Manchow Soup",
+   "desc": "",
+   "price": 190,
+   "cat": "soups",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 74
+  },
+  {
+   "slug": "avakaya-paneer-tikka",
+   "name": "Avakaya Paneer Tikka",
+   "desc": "",
+   "price": 375,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 75
+  },
+  {
+   "slug": "chilli-mushroom",
+   "name": "Chilli Mushroom",
+   "desc": "",
+   "price": 360,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 76
+  },
+  {
+   "slug": "chilli-paneer",
+   "name": "Chilli Paneer",
+   "desc": "",
+   "price": 360,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 77
+  },
+  {
+   "slug": "crispy-corn",
+   "name": "Crispy Corn",
+   "desc": "",
+   "price": 340,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 78
+  },
+  {
+   "slug": "ghee-roast-mushroom",
+   "name": "Ghee Roast Mushroom",
+   "desc": "",
+   "price": 375,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 79
+  },
+  {
+   "slug": "ghee-roast-paneer",
+   "name": "Ghee Roast Paneer",
+   "desc": "",
+   "price": 375,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 80
+  },
+  {
+   "slug": "gongura-paneer-tikka",
+   "name": "Gongura Paneer Tikka",
+   "desc": "",
+   "price": 375,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 81
+  },
+  {
+   "slug": "hara-bhara-kebab",
+   "name": "Hara Bhara Kebab",
+   "desc": "",
+   "price": 360,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 82
+  },
+  {
+   "slug": "kothimeera-mushroom",
+   "name": "Kothimeera Mushroom",
+   "desc": "",
+   "price": 360,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 83
+  },
+  {
+   "slug": "kothimeera-paneer",
+   "name": "Kothimeera Paneer",
+   "desc": "",
+   "price": 360,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 84
+  },
+  {
+   "slug": "malai-broccoli",
+   "name": "Malai Broccoli",
+   "desc": "",
+   "price": 360,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 85
+  },
+  {
+   "slug": "malai-paneer-tikka",
+   "name": "Malai Paneer Tikka",
+   "desc": "",
+   "price": 375,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 86
+  },
+  {
+   "slug": "panasakaya-jackfruit-cutlet",
+   "name": "Panasakaya (Jackfruit) Cutlet",
+   "desc": "",
+   "price": 360,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 87
+  },
+  {
+   "slug": "paneer-65",
+   "name": "Paneer 65",
+   "desc": "",
+   "price": 360,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 88
+  },
+  {
+   "slug": "paneer-tikka",
+   "name": "Paneer Tikka",
+   "desc": "",
+   "price": 375,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 89
+  },
+  {
+   "slug": "tandoori-mushroom",
+   "name": "Tandoori Mushroom",
+   "desc": "",
+   "price": 360,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 90
+  },
+  {
+   "slug": "veg-manchurian",
+   "name": "Veg Manchurian",
+   "desc": "",
+   "price": 340,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 91
+  },
+  {
+   "slug": "veg-spring-roll",
+   "name": "Veg Spring Roll",
+   "desc": "",
+   "price": 340,
+   "cat": "starters",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 92
+  },
+  {
+   "slug": "boondi-raita",
+   "name": "Boondi Raita",
+   "desc": "",
+   "price": 120,
+   "cat": "sides",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 93
+  },
+  {
+   "slug": "curd",
+   "name": "Curd",
+   "desc": "",
+   "price": 40,
+   "cat": "sides",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 94
+  },
+  {
+   "slug": "green-salad",
+   "name": "Green Salad",
+   "desc": "",
+   "price": 65,
+   "cat": "sides",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 95
+  },
+  {
+   "slug": "masala-papad",
+   "name": "Masala Papad",
+   "desc": "",
+   "price": 65,
+   "cat": "sides",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 96
+  },
+  {
+   "slug": "roasted-papad",
+   "name": "Roasted Papad",
+   "desc": "",
+   "price": 40,
+   "cat": "sides",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 97
+  },
+  {
+   "slug": "south-indian-fry-papad-2-pc",
+   "name": "South Indian Fry Papad (2 Pc)",
+   "desc": "",
+   "price": 40,
+   "cat": "sides",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 98
+  },
+  {
+   "slug": "amritsari-kulcha-combo",
+   "name": "Amritsari Kulcha Combo",
+   "desc": "",
+   "price": 270,
+   "cat": "punjabi",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 99
+  },
+  {
+   "slug": "chole-bhature",
+   "name": "Chole Bhature",
+   "desc": "",
+   "price": 240,
+   "cat": "punjabi",
+   "img": "poori.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 100
+  },
+  {
+   "slug": "curd-rice",
+   "name": "Curd Rice",
+   "desc": "",
+   "price": 165,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 101
+  },
+  {
+   "slug": "ghee-sambar-rice",
+   "name": "Ghee Sambar Rice",
+   "desc": "",
+   "price": 175,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 102
+  },
+  {
+   "slug": "millet-curd-rice",
+   "name": "Millet Curd Rice",
+   "desc": "",
+   "price": 185,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [
+    "millet"
+   ],
+   "available": 1,
+   "sort": 103
+  },
+  {
+   "slug": "millet-ghee-sambar-rice",
+   "name": "Millet Ghee Sambar Rice",
+   "desc": "",
+   "price": 200,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [
+    "millet"
+   ],
+   "available": 1,
+   "sort": 104
+  },
+  {
+   "slug": "millet-rasam-rice",
+   "name": "Millet Rasam Rice",
+   "desc": "",
+   "price": 200,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [
+    "millet"
+   ],
+   "available": 1,
+   "sort": 105
+  },
+  {
+   "slug": "muddapappu-avakaya-annam",
+   "name": "Muddapappu Avakaya Annam",
+   "desc": "",
+   "price": 175,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 106
+  },
+  {
+   "slug": "rasam-rice",
+   "name": "Rasam Rice",
+   "desc": "",
+   "price": 175,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 107
+  },
+  {
+   "slug": "bandi-style-veg-fried-rice",
+   "name": "Bandi Style Veg Fried Rice",
+   "desc": "",
+   "price": 320,
+   "cat": "chinese",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 108
+  },
+  {
+   "slug": "bandi-style-veg-soft-noodles",
+   "name": "Bandi Style Veg Soft Noodles",
+   "desc": "",
+   "price": 320,
+   "cat": "chinese",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 109
+  },
+  {
+   "slug": "chilli-garlic-veg-fried-rice",
+   "name": "Chilli Garlic Veg Fried Rice",
+   "desc": "",
+   "price": 320,
+   "cat": "chinese",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 110
+  },
+  {
+   "slug": "chilli-garlic-veg-soft-noodles",
+   "name": "Chilli Garlic Veg Soft Noodles",
+   "desc": "",
+   "price": 320,
+   "cat": "chinese",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 111
+  },
+  {
+   "slug": "ghee-jeera-rice",
+   "name": "Ghee Jeera Rice",
+   "desc": "",
+   "price": 270,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 112
+  },
+  {
+   "slug": "gongura-pulao",
+   "name": "Gongura Pulao",
+   "desc": "",
+   "price": 360,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 113
+  },
+  {
+   "slug": "gutti-vankaya-pulao",
+   "name": "Gutti Vankaya Pulao",
+   "desc": "",
+   "price": 360,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 114
+  },
+  {
+   "slug": "kaju-biryani",
+   "name": "Kaju Biryani",
+   "desc": "",
+   "price": 360,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 115
+  },
+  {
+   "slug": "mushroom-biryani",
+   "name": "Mushroom Biryani",
+   "desc": "",
+   "price": 360,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 116
+  },
+  {
+   "slug": "pachimirchi-mushroom-pulao",
+   "name": "Pachimirchi Mushroom Pulao",
+   "desc": "",
+   "price": 360,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 117
+  },
+  {
+   "slug": "pachimirchi-paneer-pulao",
+   "name": "Pachimirchi Paneer Pulao",
+   "desc": "",
+   "price": 360,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 118
+  },
+  {
+   "slug": "panasakaya-jackfruit-biryani-seasonal",
+   "name": "Panasakaya (Jackfruit) Biryani (Seasonal)",
+   "desc": "",
+   "price": 380,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "seasonal"
+   ],
+   "available": 1,
+   "sort": 119
+  },
+  {
+   "slug": "paneer-biryani",
+   "name": "Paneer Biryani",
+   "desc": "",
+   "price": 360,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 120
+  },
+  {
+   "slug": "schezwan-veg-fried-rice",
+   "name": "Schezwan Veg Fried Rice",
+   "desc": "",
+   "price": 320,
+   "cat": "chinese",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 121
+  },
+  {
+   "slug": "schezwan-veg-soft-noodles",
+   "name": "Schezwan Veg Soft Noodles",
+   "desc": "",
+   "price": 320,
+   "cat": "chinese",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 122
+  },
+  {
+   "slug": "steamed-millet-rice",
+   "name": "Steamed Millet Rice",
+   "desc": "",
+   "price": 150,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [
+    "millet"
+   ],
+   "available": 1,
+   "sort": 123
+  },
+  {
+   "slug": "steamed-rice",
+   "name": "Steamed Rice",
+   "desc": "",
+   "price": 125,
+   "cat": "rice",
+   "img": "thali.jpg",
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 124
+  },
+  {
+   "slug": "ulavacharu-veg-biryani",
+   "name": "Ulavacharu Veg Biryani",
+   "desc": "",
+   "price": 360,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 125
+  },
+  {
+   "slug": "veg-dum-biryani",
+   "name": "Veg Dum Biryani",
+   "desc": "",
+   "price": 340,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 126
+  },
+  {
+   "slug": "veg-millet-pulao",
+   "name": "Veg Millet Pulao",
+   "desc": "",
+   "price": 370,
+   "cat": "biryani",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "millet"
+   ],
+   "available": 1,
+   "sort": 127
+  },
+  {
+   "slug": "aloo-paratha",
+   "name": "Aloo Paratha",
+   "desc": "",
+   "price": 120,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 128
+  },
+  {
+   "slug": "butter-naan",
+   "name": "Butter Naan",
+   "desc": "",
+   "price": 85,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 129
+  },
+  {
+   "slug": "butter-tandoori-roti",
+   "name": "Butter Tandoori Roti",
+   "desc": "",
+   "price": 75,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 130
+  },
+  {
+   "slug": "chilli-cheese-naan",
+   "name": "Chilli Cheese Naan",
+   "desc": "",
+   "price": 115,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "spicy"
+   ],
+   "available": 1,
+   "sort": 131
+  },
+  {
+   "slug": "garlic-naan",
+   "name": "Garlic Naan",
+   "desc": "",
+   "price": 85,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 132
+  },
+  {
+   "slug": "lacha-paratha",
+   "name": "Lacha Paratha",
+   "desc": "",
+   "price": 100,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 133
+  },
+  {
+   "slug": "masala-kulcha",
+   "name": "Masala Kulcha",
+   "desc": "",
+   "price": 120,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 134
+  },
+  {
+   "slug": "methi-paratha",
+   "name": "Methi Paratha",
+   "desc": "",
+   "price": 120,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 135
+  },
+  {
+   "slug": "onion-kulcha",
+   "name": "Onion Kulcha",
+   "desc": "",
+   "price": 110,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 136
+  },
+  {
+   "slug": "plain-kulcha",
+   "name": "Plain Kulcha",
+   "desc": "",
+   "price": 85,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 137
+  },
+  {
+   "slug": "plain-naan",
+   "name": "Plain Naan",
+   "desc": "",
+   "price": 75,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 138
+  },
+  {
+   "slug": "tandoori-roti",
+   "name": "Tandoori Roti",
+   "desc": "",
+   "price": 65,
+   "cat": "breads",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 139
+  },
+  {
+   "slug": "kaadhale-spl-podi-pack-100-gms",
+   "name": "Kaadhale Spl Podi Pack (100 Gms)",
+   "desc": "",
+   "price": 85,
+   "cat": "extras",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "house-special"
+   ],
+   "available": 1,
+   "sort": 140
+  },
+  {
+   "slug": "extra-aloo-masala",
+   "name": "Extra Aloo Masala",
+   "desc": "",
+   "price": 30,
+   "cat": "extras",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 141
+  },
+  {
+   "slug": "extra-curd",
+   "name": "Extra Curd",
+   "desc": "",
+   "price": 40,
+   "cat": "extras",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 142
+  },
+  {
+   "slug": "extra-curry",
+   "name": "Extra Curry",
+   "desc": "",
+   "price": 35,
+   "cat": "extras",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 143
+  },
+  {
+   "slug": "extra-ghee",
+   "name": "Extra Ghee",
+   "desc": "",
+   "price": 30,
+   "cat": "extras",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 144
+  },
+  {
+   "slug": "extra-white-rice",
+   "name": "Extra White Rice",
+   "desc": "",
+   "price": 50,
+   "cat": "extras",
+   "img": null,
+   "best": 0,
+   "tags": [],
+   "available": 1,
+   "sort": 145
+  },
+  {
+   "slug": "bellam-filter-coffee-flask",
+   "name": "Bellam Filter Coffee Flask",
+   "desc": "",
+   "price": 325,
+   "cat": "flasks",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "shares well"
+   ],
+   "available": 1,
+   "sort": 146
+  },
+  {
+   "slug": "chai-flask",
+   "name": "Chai Flask",
+   "desc": "",
+   "price": 280,
+   "cat": "flasks",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "shares well"
+   ],
+   "available": 1,
+   "sort": 147
+  },
+  {
+   "slug": "filter-coffee-flask",
+   "name": "Filter Coffee Flask",
+   "desc": "",
+   "price": 280,
+   "cat": "flasks",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "shares well"
+   ],
+   "available": 1,
+   "sort": 148
+  },
+  {
+   "slug": "lemon-tea-flask",
+   "name": "Lemon Tea Flask",
+   "desc": "",
+   "price": 280,
+   "cat": "flasks",
+   "img": null,
+   "best": 0,
+   "tags": [
+    "shares well"
+   ],
+   "available": 1,
+   "sort": 149
+  }
+ ]
+}

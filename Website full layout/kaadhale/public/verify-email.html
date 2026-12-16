@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light" data-theme="copper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify your email · KAADHALE</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    body { overflow: auto; display: grid; place-items: center; min-height: 100vh; padding: 24px;
+      background: radial-gradient(900px 480px at 80% -10%, var(--c-hero-glow), transparent 60%), var(--c-bg); }
+    .v-card { width: min(460px, 100%); text-align: center; }
+    .v-card img.logo { width: 200px; margin: 0 auto 18px; border-radius: 10px; box-shadow: 0 14px 30px -18px rgba(var(--c-shadow), .5); }
+    .v-ico { width: 74px; height: 74px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto 14px; }
+    .v-ico svg { width: 34px; height: 34px; }
+    .v-ico.ok { background: color-mix(in srgb, var(--c-green) 16%, transparent); color: var(--c-green); }
+    .v-ico.bad { background: color-mix(in srgb, var(--c-red) 14%, transparent); color: var(--c-red); }
+    .v-ico.wait { background: var(--c-primary-soft); color: var(--c-primary); }
+    h1 { font-size: 34px; margin-bottom: 8px; }
+    p { color: var(--c-ink-2); margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <main class="card v-card">
+    <img class="logo" src="img/logo.png" alt="KAADHALE — Pure Vegetarian · Secunderabad" width="200" height="84">
+    <div class="v-ico wait" id="ico" aria-hidden="true"><span class="spinner"></span></div>
+    <h1 id="title">Checking your link…</h1>
+    <p id="text">One moment while we verify your email address.</p>
+    <a class="btn btn-primary btn-lg" id="go" href="/#account" hidden>Go to your account</a>
+  </main>
+  <script type="module" src="js/verify.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+/* KAADHALE — inline SVG icon set (stroke icons, 24×24 grid). No external icon fonts. */
+const P = (d, extra = '') => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ${extra}>${d}</svg>`;
+
+export const icons = {
+  home: P('<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/>'),
+  menu: P('<path d="M4 5h16M4 12h16M4 19h10"/>'),
+  star: P('<path d="m12 2.8 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.6l-5.8 3.1 1.1-6.5L2.6 9.6l6.5-.9L12 2.8z"/>'),
+  starFill: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.6l-5.8 3.1 1.1-6.5L2.6 9.6l6.5-.9L12 2.8z"/></svg>`,
+  reserve: P('<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15.5 2 2 4-4"/>'),
+  cart: P('<circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M3 3.5h2.2l2.3 12h10.6l2.2-8.5H6.4"/>'),
+  user: P('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.4-3.8 4.4-5.5 8-5.5s6.6 1.7 8 5.5"/>'),
+  reviews: P('<path d="M21 12a8.5 8.5 0 0 1-12.5 7.4L4 21l1.6-4.4A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 14h4.5"/>'),
+  info: P('<circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.3"/>'),
+  phone: P('<path d="M5 3.5h4l1.6 4.4-2.4 1.8a13 13 0 0 0 6.1 6.1l1.8-2.4 4.4 1.6v4a2 2 0 0 1-2.2 2A17.6 17.6 0 0 1 3 5.7 2 2 0 0 1 5 3.5z"/>'),
+  legal: P('<path d="M6 2.5h9l4 4V21.5H6z"/><path d="M14.5 2.5v4.5H19"/><path d="M9 12h6M9 15.5h6M9 8.5h2.5"/>'),
+  search: P('<circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.2-4.2"/>'),
+  sun: P('<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/>'),
+  moon: P('<path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/>'),
+  plus: P('<path d="M12 5v14M5 12h14"/>'),
+  minus: P('<path d="M5 12h14"/>'),
+  close: P('<path d="M6 6l12 12M18 6 6 18"/>'),
+  check: P('<path d="m4.5 12.5 5 5 10-11"/>'),
+  checkCircle: P('<circle cx="12" cy="12" r="9.5"/><path d="m8 12.5 2.8 2.8L16 9.5"/>'),
+  alert: P('<path d="M12 3 2.5 20h19z"/><path d="M12 9.5v4.5M12 17.2v.3"/>'),
+  arrowRight: P('<path d="M4 12h16M13 5l7 7-7 7"/>'),
+  arrowUp: P('<path d="M12 20V4M5 11l7-7 7 7"/>'),
+  arrowLeft: P('<path d="M20 12H4M11 5l-7 7 7 7"/>'),
+  pin: P('<path d="M12 21.5s7-6.2 7-11.5a7 7 0 1 0-14 0c0 5.3 7 11.5 7 11.5z"/><circle cx="12" cy="9.8" r="2.6"/>'),
+  clock: P('<circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2.2"/>'),
+  mail: P('<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/>'),
+  copy: P('<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>'),
+  share: P('<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="5.5" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"/>'),
+  eye: P('<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>'),
+  eyeOff: P('<path d="M3 3l18 18M10.6 5.2A9.8 9.8 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.2M6.5 6.9A16.6 16.6 0 0 0 2 12s3.6 7 10 7c1.6 0 3.1-.4 4.4-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>'),
+  del: P('<path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13.5h9l1-13.5M10 11v6M14 11v6"/>'),
+  delivery: P('<path d="M3 16V7h11v9M14 10h4l3 3.2V16h-7"/><circle cx="7" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/>'),
+  bag: P('<path d="M5 8h14l-1 12.5H6z"/><path d="M8.5 10.5V7a3.5 3.5 0 0 1 7 0v3.5"/>'),
+  dine: P('<path d="M7 3v8M5 3v3.5a2 2 0 0 0 4 0V3M7 11v10M16 3c-1.8 1.2-2.5 3-2.5 5.5 0 1.7.8 2.7 2.5 3V21M16 3v8.5"/>'),
+  card: P('<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19M6 15h4"/>'),
+  upi: P('<path d="M5 4.5 2 12l3 7.5M19 4.5 22 12l-3 7.5M15.5 5.5 9 18.5M12.5 5.5 6 18.5"/>'),
+  cash: P('<rect x="2.5" y="6.5" width="19" height="11" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v.2M18 14.5v.2"/>'),
+  print: P('<path d="M7 8V3h10v5M7 17H4a1.5 1.5 0 0 1-1.5-1.5v-6A1.5 1.5 0 0 1 4 8h16a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 20 17h-3"/><rect x="7" y="14" width="10" height="7"/>'),
+  filter: P('<path d="M3 5h18l-7 8v6l-4-2v-4z"/>'),
+  logout: P('<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>'),
+  edit: P('<path d="M4 20h4l11-11-4-4L4 16v4z"/><path d="m13.5 6.5 4 4"/>'),
+  spoon: P('<path d="M7 3c-2 0-3.5 2-3.5 5 0 2.4 1.2 4 3 4.4V21M7 3c2 0 3.5 2 3.5 5 0 2.4-1.2 4-3 4.4"/><path d="M17.5 3c-1.8 0-3 1.8-3 4s1.2 3.6 3 3.6V21M17.5 3c1.8 0 3 1.8 3 4s-1.2 3.6-3 3.6"/>'),
+  idli: P('<ellipse cx="12" cy="8" rx="8.5" ry="4.5"/><path d="M3.5 8v3c0 2.5 3.8 4.5 8.5 4.5s8.5-2 8.5-4.5V8"/><path d="M5 19.5h14"/>'),
+  dosa: P('<path d="M3 16c2-7 6-11 9-11 5 0 9 5 9 11z"/><path d="M3 16h18"/><path d="M9 8.5c1-1.5 2-2.3 3.4-2.7"/>'),
+  griddle: P('<circle cx="12" cy="12" r="9"/><circle cx="9.5" cy="10" r="1"/><circle cx="14" cy="9.5" r="1"/><circle cx="13" cy="14.2" r="1"/><circle cx="8.6" cy="14.6" r=".9"/>'),
+  skewer: P('<path d="M5 19 19 5M4 20l1-1M20 4l-1 1"/><rect x="7.5" y="9.5" width="4" height="4" rx="1" transform="rotate(45 9.5 11.5)"/><rect x="12.5" y="4.5" width="4" height="4" rx="1" transform="rotate(45 14.5 6.5)"/>'),
+  soup: P('<path d="M3.5 11.5h17c0 4.5-3.8 8-8.5 8s-8.5-3.5-8.5-8z"/><path d="M8 8c0-1.5 1.4-1.5 1.4-3M12.3 8c0-1.5 1.4-1.5 1.4-3M16.6 8c0-1.5 1.4-1.5 1.4-3"/>'),
+  side: P('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/>'),
+  rice: P('<path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M7.5 8.5c.8-2 1.6-3 2.5-3.5M11 7.8c.8-2 1.6-3 2.5-3.5M14.5 8.5c.8-2 1.6-3 2.5-3.5"/>'),
+  biryani: P('<path d="M4 11h16c0 4.4-3.6 7.5-8 7.5S4 15.4 4 11z"/><path d="M7 11c0-3 2.2-5.5 5-5.5s5 2.5 5 5.5"/><path d="M9 21h6"/>'),
+  noodle: P('<path d="M4 12h16c0 4.4-3.6 7.5-8 7.5S4 16.4 4 12z"/><path d="M6 8.5c3-1.4 9-1.4 12 0M8 5.5c2.6-1 5.4-1 8 0"/>'),
+  kulcha: P('<path d="M4 15c0-5 3.6-8.5 8-8.5s8 3.5 8 8.5c0 .8-.7 1.5-1.5 1.5h-13C4.7 16.5 4 15.8 4 15z"/><path d="M8 12.5c2.5-1 5.5-1 8 0"/>'),
+  bread: P('<path d="M4 10c0-3 2.5-5 8-5s8 2 8 5c0 1.4-1 2.3-2.4 2.3V19H6.4v-6.7C5 12.3 4 11.4 4 10z"/>'),
+  snack: P('<path d="M5 9h14l-2 11H7z"/><path d="M8 9c0-4 8-4 8 0"/>'),
+  dessert: P('<path d="M7 10h10l-1.4 10.5H8.4z"/><path d="M8.5 10c0-3.5 7-3.5 7 0"/><path d="M12 6.5V4"/><circle cx="12" cy="3.2" r="1"/>'),
+  cup: P('<path d="M4 8h12v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 9.5h1.8a2.7 2.7 0 0 1 0 5.4H16"/><path d="M8 5c0-1 1-1.2 1-2.2M11.5 5c0-1 1-1.2 1-2.2"/>'),
+  flask: P('<path d="M9 3h6M10 3v5.5L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9.5V3"/><path d="M7.5 15h9"/>'),
+  play: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>`,
+  walk: P('<circle cx="13" cy="4.5" r="1.8"/><path d="m9 21 2.5-6-2-2.5.8-5 3.2 2.2 2.5 1.3M11.5 15l3 6M9.5 7.5 6 9.5M17 20l-1.5-5.5"/>'),
+  rotate: P('<path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 3v5h-5"/>'),
+  eye3d: P('<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>'),
+  layers: P('<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12.5 9 5 9-5M3 17l9 5 9-5"/>'),
+  chart: P('<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>'),
+  box: P('<path d="m12 3 8.5 4.5v9L12 21l-8.5-4.5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/>'),
+  users: P('<circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20c1.1-3.2 3.6-4.8 6.5-4.8s5.4 1.6 6.5 4.8"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 15.4c1.7.6 3 2 3.6 4.1"/>'),
+  shield: P('<path d="M12 2.5 4.5 5.5v6c0 4.6 3.2 8 7.5 10 4.3-2 7.5-5.4 7.5-10v-6z"/><path d="m8.8 12 2.3 2.3 4.3-4.5"/>'),
+  settings: P('<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>'),
+  refresh: P('<path d="M20 11A8 8 0 0 0 5.5 6.5L3.5 8.5M4 13a8 8 0 0 0 14.5 4.5l2-2"/><path d="M3.5 4v4.5H8M20.5 20v-4.5H16"/>'),
+  whatsapp: P('<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M8.8 9.2c0 3 2.4 5.6 5.6 6 .8.1 1.5-.5 1.5-1.3l-1.8-1.1-1 .9c-1-.5-1.9-1.4-2.4-2.4l.9-1-1.1-1.8c-.9 0-1.7.6-1.7 1.7z" stroke-width="1.4"/>'),
+  leaf: P('<path d="M4 20c0-9 5-15 16-16-1 11-7 16-16 16z"/><path d="M4 20c3-6 8-10 12-12"/>'),
+  sparkle: P('<path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.5 2.5M15.9 15.9l2.5 2.5M18.4 5.6l-2.5 2.5M8.1 15.9l-2.5 2.5"/>'),
+  list: P('<path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1.2"/><circle cx="3.5" cy="12" r="1.2"/><circle cx="3.5" cy="18" r="1.2"/>'),
+  bell: P('<path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/>'),
+  pin2: P('<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.4"/>')
+};
+
+/** Returns the SVG markup for an icon. Unknown names return an empty string. */
+export const icon = (name) => icons[name] || '';
+
+/** Simple stars string for ratings */
+export const stars = (rating) => {
+  const r = Math.round(Number(rating) || 0);
+  let out = '';
+  for (let i = 1; i <= 5; i++) out += `<span aria-hidden="true">${i <= r ? '★' : '☆'}</span>`;
+  return out;
+};
